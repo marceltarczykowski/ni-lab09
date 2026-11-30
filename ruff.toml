@@ -1,0 +1,16 @@
+[lint]
+select = ["ALL"]
+ignore = [
+    "D",      # pydocstyle - docstrings
+    "ANN",    # flake8-annotations - type annotations
+    "FBT",    # flake8-boolean-trap - boolean parameters
+    "T20",    # flake8-print - print statements
+    "S",      # flake8-bandit - security
+    "PTH",    # flake8-use-pathlib - prefer pathlib
+    "TD",     # flake8-todos
+    "FIX",    # flake8-fixme
+    "ERA",    # eradicate - commented out code
+    "ARG",    # flake8-unused-arguments
+    "PD",     # pandas-vet
+    "INP",    # flake8-no-pep420
+]
