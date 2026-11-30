@@ -27,7 +27,7 @@ class Manager:
     def __init__(self, parameters: Parameters):
         self.parameters = parameters
 
-        self.apartments = {}
+        self.apartments = {
         self.tenants = {}
         self.transfers = []
         self.bills = []
